@@ -193,12 +193,20 @@ To add another language, open `NetGuard/Localizable.xcstrings` in Xcode, add the
 
 ## Roadmap
 
+Done:
 - [x] English localization (EN + FR, follows system language)
-- [ ] `NWBrowser` — replace `dns-sd` subprocess for Bonjour discovery
-- [ ] `SFCertificatePanel` — native macOS "View Certificate" button
-- [ ] Advanced device fingerprinting (Bonjour services × HTTP banner × OUI)
-- [ ] User notes per device (persisted in SwiftData)
-- [ ] VoiceOver / Accessibility labels
+- [x] `NWBrowser` Bonjour discovery, resolved without connecting to devices (1.1.6)
+- [x] `SFCertificatePanel` — native macOS "View Certificate" button
+- [x] Device fingerprinting (Bonjour services and Apple model × HTTP banner × UPnP × OUI × hostname)
+- [x] User names, notes and type override per device (persisted in SwiftData)
+- [x] VoiceOver labels on the map, sidebar alerts and device detail
+
+Planned:
+- [ ] Generic "Computer" type for Windows and Linux PCs — [#61](https://github.com/Lyosis/NetGuard/issues/61)
+- [ ] Generic "Phone" type for Android phones — [#62](https://github.com/Lyosis/NetGuard/issues/62)
+- [ ] Always-visible map search with exact IP matching — [#63](https://github.com/Lyosis/NetGuard/issues/63)
+- [ ] Scheduled background scans (`NSBackgroundActivityScheduler`)
+- [ ] Swift 6 strict concurrency — [#31](https://github.com/Lyosis/NetGuard/issues/31)
 - [ ] FoundationModels — on-device AI security recommendations (macOS 26 + Apple Intelligence)
 
 ---
