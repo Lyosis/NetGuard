@@ -165,6 +165,7 @@ enum L10n {
         static let badgeTrusted    = t("cert.badge.trusted",    "Approuvé")
         static let badgeUntrusted  = t("cert.badge.untrusted",  "Non approuvé")
         static let badgeSelfSigned = t("cert.badge.self_signed","Auto-signé")
+        static let badgeChainIncomplete = t("cert.badge.chain_incomplete", "Chaîne incomplète")
         static let badgeExpired    = t("cert.badge.expired",    "Expiré")
         static let badgeNearExpiry = t("cert.badge.near_expiry","Bientôt expiré")
         static func daysLeft(_ n: Int) -> String {
@@ -367,6 +368,9 @@ enum L10n {
         static let certSelfTitle = t("vuln.cert.self.title", "Certificat SSL auto-signé")
         static func certSelfDesc(_ ip: String) -> String { t("vuln.cert.self.desc", "Sur %@ — Le certificat n'est pas signé par une autorité reconnue", ip) }
         static let certSelfReco  = t("vuln.cert.self.reco", "Utiliser un certificat émis par Let's Encrypt ou installer le certificat racine sur les clients de confiance.")
+        static let certChainTitle = t("vuln.cert.chain.title", "Chaîne de certificats incomplète")
+        static func certChainDesc(_ ip: String) -> String { t("vuln.cert.chain.desc", "Sur %@ — L'appareil n'envoie pas le certificat de l'autorité qui a signé le sien", ip) }
+        static let certChainReco  = t("vuln.cert.chain.reco", "Installer le certificat intermédiaire (chaîne complète) dans la configuration HTTPS de l'appareil.")
         static let certInvalidTitle = t("vuln.cert.invalid.title", "Certificat SSL invalide")
         static func certInvalidDesc(_ ip: String, _ reason: String) -> String { t("vuln.cert.invalid.desc", "Sur %1$@ — %2$@", ip, reason) }
         static let certInvalidReco  = t("vuln.cert.invalid.reco", "Vérifier la configuration TLS du service. Le certificat n'est pas accepté par les clients standards.")
@@ -424,6 +428,8 @@ enum L10n {
         static let certExpiredDetail = t("af.cert.expired.detail", "Les connexions HTTPS ne sont plus sécurisées.")
         static let certSelfTitle  = t("af.cert.self.title",  "Certificat auto-signé")
         static let certSelfDetail = t("af.cert.self.detail", "Impossible de vérifier l'authenticité du serveur.")
+        static let certChainTitle  = t("af.cert.chain.title",  "Chaîne de certificats incomplète")
+        static let certChainDetail = t("af.cert.chain.detail", "Le certificat de l'émetteur manque : impossible de vérifier l'authenticité du serveur.")
         static func manyPortsTitle(_ count: Int) -> String { t("af.many_ports.title", "%d ports ouverts", count) }
         static let manyPortsDetail = t("af.many_ports.detail", "Réduire la surface d'attaque en fermant les services inutilisés.")
         static let unknownTitle  = t("af.unknown.title",  "Appareil non identifié")

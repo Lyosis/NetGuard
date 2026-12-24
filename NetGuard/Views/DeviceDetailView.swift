@@ -122,6 +122,9 @@ struct DeviceDetailView: View {
                     if cert.isTrusted {
                         CertBadge(label: L10n.Certificate.badgeTrusted,
                                   color: Color(red: 0.2, green: 0.75, blue: 0.4))
+                    } else if cert.isChainIncomplete == true && !cert.isExpired {
+                        CertBadge(label: L10n.Certificate.badgeChainIncomplete,
+                                  color: Color(red: 1.0, green: 0.6, blue: 0.0))
                     } else if !cert.isSelfSigned && !cert.isExpired {
                         CertBadge(label: L10n.Certificate.badgeUntrusted,
                                   color: Color(red: 0.9, green: 0.4, blue: 0.1))

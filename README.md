@@ -74,7 +74,7 @@ No telemetry. No cloud. No subscription.
 ### 🔒 Security Audit
 - **Risk score** (0–100) per device with color-coded gauge
 - Detects dangerous open ports: Telnet, FTP, VNC, RDP, SMB, exposed databases…
-- Checks for expired or self-signed SSL certificates
+- Checks for expired or self-signed SSL certificates, and incomplete certificate chains
 - Tests default credentials (admin/admin, admin/1234…) against web interfaces on LAN
 - Flags unknown devices as potential intrusions
 

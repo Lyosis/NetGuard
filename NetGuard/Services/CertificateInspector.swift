@@ -35,7 +35,12 @@ enum CertificateInspector {
         let validTo   = (SecCertificateCopyNotValidAfterDate(leaf)  as Date?) ?? .distantFuture
 
         // 6. Auto-signé : comparaison des séquences DER normalisées (robuste)
-        let isSelfSigned = isCertSelfSigned(leaf, chainLength: chain.count)
+        let isSelfSigned = isSelfIssued(leaf)
+
+        // 6 bis. Chaîne incomplète : non validée et le dernier maillon n'est pas
+        // une racine. L'appareil n'a pas envoyé le certificat de son émetteur ;
+        // à partir de macOS 27.4, le système ne le télécharge plus à sa place.
+        let isChainIncomplete = !isTrusted && !(chain.last.map(isSelfIssued) ?? false)
 
         // 7. Expiré : dérivé
         let isExpired = validTo < Date()
@@ -48,20 +53,21 @@ enum CertificateInspector {
             isSelfSigned: isSelfSigned,
             isExpired: isExpired,
             isTrusted: isTrusted,
-            trustErrorDescription: errorDescription
+            trustErrorDescription: errorDescription,
+            isChainIncomplete: isChainIncomplete
         )
     }
 
     // MARK: - Helpers privés
 
-    /// Compare les séquences DER normalisées du sujet et de l'émetteur.
-    /// Si elles sont identiques (ou si la chaîne ne contient qu'un certificat),
-    /// le certificat est auto-signé.
-    private static func isCertSelfSigned(_ cert: SecCertificate, chainLength: Int) -> Bool {
-        let subjectDER = SecCertificateCopyNormalizedSubjectSequence(cert) as Data?
-        let issuerDER  = SecCertificateCopyNormalizedIssuerSequence(cert)  as Data?
-        if let s = subjectDER, let i = issuerDER, s == i { return true }
-        return chainLength == 1
+    /// Vrai si le sujet et l'émetteur (séquences DER normalisées) sont identiques.
+    /// La longueur de la chaîne ne dit rien : une chaîne d'un seul certificat peut
+    /// aussi venir d'un serveur qui n'envoie pas son certificat intermédiaire.
+    private static func isSelfIssued(_ cert: SecCertificate) -> Bool {
+        guard let subject = SecCertificateCopyNormalizedSubjectSequence(cert) as Data?,
+              let issuer  = SecCertificateCopyNormalizedIssuerSequence(cert) as Data?
+        else { return false }
+        return subject == issuer
     }
 
     /// Extrait le Common Name (CN) du champ Issuer via `SecCertificateCopyValues`.
