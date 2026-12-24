@@ -29,6 +29,11 @@ struct CertificateInfo: Codable, Equatable {
     /// `CFErrorCopyDescription`.
     var trustErrorDescription: String?
 
+    /// Vrai si le certificat n'est pas validé faute du certificat de son émetteur.
+    /// Optionnel : absent des certificats enregistrés avant la 1.1.7, qui doivent
+    /// rester décodables.
+    var isChainIncomplete: Bool?
+
     // MARK: - Helpers d'affichage
 
     /// Nombre de jours restants avant expiration. Négatif si déjà expiré.

@@ -86,6 +86,12 @@ actor SecurityAuditor {
                                       title: L10n.AuditFinding.certSelfTitle,
                                       detail: L10n.AuditFinding.certSelfDetail))
             }
+            if cert.isChainIncomplete == true {
+                score -= 10
+                findings.append(.init(severity: .medium,
+                                      title: L10n.AuditFinding.certChainTitle,
+                                      detail: L10n.AuditFinding.certChainDetail))
+            }
         }
 
         // Trop de ports ouverts

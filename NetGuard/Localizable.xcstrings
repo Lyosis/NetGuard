@@ -369,6 +369,23 @@
         }
       }
     },
+    "af.cert.chain.detail" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The issuer's certificate is missing: unable to verify the server's authenticity."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le certificat de l'émetteur manque : impossible de vérifier l'authenticité du serveur."
+          }
+        }
+      }
+    },
     "af.cert.self.detail" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -382,6 +399,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Impossible de vérifier l'authenticité du serveur."
+          }
+        }
+      }
+    },
+    "af.cert.chain.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Incomplete certificate chain"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chaîne de certificats incomplète"
           }
         }
       }
@@ -1013,6 +1047,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bientôt expiré"
+          }
+        }
+      }
+    },
+    "cert.badge.chain_incomplete" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Incomplete chain"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chaîne incomplète"
           }
         }
       }
@@ -4611,6 +4662,23 @@
         }
       }
     },
+    "vuln.cert.chain.desc" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On %@ — The device does not send the certificate of the authority that signed its own"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sur %@ — L'appareil n'envoie pas le certificat de l'autorité qui a signé le sien"
+          }
+        }
+      }
+    },
     "vuln.cert.self.desc" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -4628,6 +4696,23 @@
         }
       }
     },
+    "vuln.cert.chain.reco" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Install the intermediate certificate (full chain) in the device's HTTPS configuration."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installer le certificat intermédiaire (chaîne complète) dans la configuration HTTPS de l'appareil."
+          }
+        }
+      }
+    },
     "vuln.cert.self.reco" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -4641,6 +4726,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Utiliser un certificat émis par Let's Encrypt ou installer le certificat racine sur les clients de confiance."
+          }
+        }
+      }
+    },
+    "vuln.cert.chain.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Incomplete certificate chain"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chaîne de certificats incomplète"
           }
         }
       }
