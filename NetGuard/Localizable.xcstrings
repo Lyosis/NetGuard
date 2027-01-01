@@ -375,13 +375,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The issuer's certificate is missing: unable to verify the server's authenticity."
+            "value" : "Authority unknown to this Mac or missing intermediate certificate: unable to verify the server's authenticity."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le certificat de l'émetteur manque : impossible de vérifier l'authenticité du serveur."
+            "value" : "Autorité inconnue de ce Mac ou certificat intermédiaire manquant : impossible de vérifier l'authenticité du serveur."
           }
         }
       }
@@ -409,13 +409,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Incomplete certificate chain"
+            "value" : "Unknown certificate authority"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chaîne de certificats incomplète"
+            "value" : "Autorité de certification inconnue"
           }
         }
       }
@@ -1057,13 +1057,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Incomplete chain"
+            "value" : "Unknown authority"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chaîne incomplète"
+            "value" : "Autorité inconnue"
           }
         }
       }
@@ -4668,13 +4668,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "On %@ — The device does not send the certificate of the authority that signed its own"
+            "value" : "On %@ — The certificate comes from an authority this Mac does not know, or an intermediate certificate is missing"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sur %@ — L'appareil n'envoie pas le certificat de l'autorité qui a signé le sien"
+            "value" : "Sur %@ — Le certificat vient d'une autorité que ce Mac ne connaît pas, ou un certificat intermédiaire manque"
           }
         }
       }
@@ -4702,13 +4702,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Install the intermediate certificate (full chain) in the device's HTTPS configuration."
+            "value" : "Normal if the manufacturer uses its own authority (routers, smart devices). Otherwise, install the full chain on the device."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Installer le certificat intermédiaire (chaîne complète) dans la configuration HTTPS de l'appareil."
+            "value" : "Normal si le fabricant utilise sa propre autorité (box, objets connectés). Sinon, installer la chaîne complète sur l'appareil."
           }
         }
       }
@@ -4736,13 +4736,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Incomplete certificate chain"
+            "value" : "Unknown certificate authority"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chaîne de certificats incomplète"
+            "value" : "Autorité de certification inconnue"
           }
         }
       }

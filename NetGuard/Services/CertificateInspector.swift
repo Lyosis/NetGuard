@@ -38,8 +38,10 @@ enum CertificateInspector {
         let isSelfSigned = isSelfIssued(leaf)
 
         // 6 bis. Chaîne incomplète : non validée et le dernier maillon n'est pas
-        // une racine. L'appareil n'a pas envoyé le certificat de son émetteur ;
-        // à partir de macOS 27.4, le système ne le télécharge plus à sa place.
+        // une racine. Soit un intermédiaire manque (à partir de macOS 27.4, le
+        // système ne le télécharge plus), soit la racine est privée et inconnue
+        // de ce Mac : un serveur n'est pas tenu de l'envoyer. Rien dans la chaîne
+        // ne permet de distinguer les deux.
         let isChainIncomplete = !isTrusted && !(chain.last.map(isSelfIssued) ?? false)
 
         // 7. Expiré : dérivé
