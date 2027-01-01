@@ -369,6 +369,23 @@
         }
       }
     },
+    "af.cert.chain.detail" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Authority unknown to this Mac or missing intermediate certificate: unable to verify the server's authenticity."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorité inconnue de ce Mac ou certificat intermédiaire manquant : impossible de vérifier l'authenticité du serveur."
+          }
+        }
+      }
+    },
     "af.cert.self.detail" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -382,6 +399,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Impossible de vérifier l'authenticité du serveur."
+          }
+        }
+      }
+    },
+    "af.cert.chain.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown certificate authority"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorité de certification inconnue"
           }
         }
       }
@@ -1013,6 +1047,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bientôt expiré"
+          }
+        }
+      }
+    },
+    "cert.badge.chain_incomplete" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown authority"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorité inconnue"
           }
         }
       }
@@ -4611,6 +4662,23 @@
         }
       }
     },
+    "vuln.cert.chain.desc" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On %@ — The certificate comes from an authority this Mac does not know, or an intermediate certificate is missing"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sur %@ — Le certificat vient d'une autorité que ce Mac ne connaît pas, ou un certificat intermédiaire manque"
+          }
+        }
+      }
+    },
     "vuln.cert.self.desc" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -4628,6 +4696,23 @@
         }
       }
     },
+    "vuln.cert.chain.reco" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Normal if the manufacturer uses its own authority (routers, smart devices). Otherwise, install the full chain on the device."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Normal si le fabricant utilise sa propre autorité (box, objets connectés). Sinon, installer la chaîne complète sur l'appareil."
+          }
+        }
+      }
+    },
     "vuln.cert.self.reco" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -4641,6 +4726,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Utiliser un certificat émis par Let's Encrypt ou installer le certificat racine sur les clients de confiance."
+          }
+        }
+      }
+    },
+    "vuln.cert.chain.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown certificate authority"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorité de certification inconnue"
           }
         }
       }

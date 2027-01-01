@@ -29,6 +29,12 @@ struct CertificateInfo: Codable, Equatable {
     /// `CFErrorCopyDescription`.
     var trustErrorDescription: String?
 
+    /// Vrai si la chaîne non validée s'arrête avant une racine : intermédiaire
+    /// manquant ou autorité privée inconnue de ce Mac.
+    /// Optionnel : absent des certificats enregistrés avant la 1.1.7, qui doivent
+    /// rester décodables.
+    var isChainIncomplete: Bool?
+
     // MARK: - Helpers d'affichage
 
     /// Nombre de jours restants avant expiration. Négatif si déjà expiré.
